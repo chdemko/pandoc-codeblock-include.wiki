@@ -9,7 +9,8 @@ In the attributes of a `CodeBlock` element, you can specify an file to be includ
 Example
 -------
 
-Demonstration: Using [pandoc-codeblock-include-sample.txt] as input gives output file in [pdf].
+Demonstration: Using [pandoc-codeblock-include-sample.txt] as input gives output file in [pdf] (use [lorem] content).
 
 [pandoc-codeblock-include-sample.txt]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-codeblock-include/images/pandoc-codeblock-include-sample.txt
+[lorem]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-codeblock-include/images/lorem
 [pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-codeblock-include/images/pandoc-codeblock-include-sample.pdf
